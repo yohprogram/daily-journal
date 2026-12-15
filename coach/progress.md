@@ -1,0 +1,41 @@
+# Progress
+
+Started: 2026-12-16. Daily budget: about 60 min (design/SHM about 25-30, language about 20, journal 10).
+
+## Levels
+- English: unknown (EF SET pending)
+- German: unknown (Goethe placement pending)
+
+## Track D: design office + SHM
+Status legend: [x] done, [~] partial, [ ] next
+
+Setup week (Module 0, load sheet "Lastannahmen", split into short steps)
+- [ ] D0a Snow: Dlubal Geo-Zone Tool for your address, then roof snow load s = mu1 Ce Ct sk, 35 deg duo-pitch house (25 min)
+- [ ] D0b Wind: wind zone and qp from the simplified NA table, house about 9 m high, note terrain assumption (25 min)
+- [ ] D0c Write the one-page "Lastannahmen" in German with clause references, send a photo; Claude reviews as Prüfingenieur (25 min)
+- [ ] D0d Fix review findings, explain each number without notes (20 min)
+
+From January 2027 (from the plan)
+- [ ] A1 Position plan and load take-down (3 x 25-30 min steps), then S1 Dlubal Academy RFEM 6 for beginners
+- [ ] B1 Automated OMA pipeline (pyOMA2, KW51 data), one module a week
+- Monday drill rotation: pre-design, find the error, read a drawing, clause hunt, office German
+
+## Track L: English, German, communication
+Week 0 baselines
+- [ ] L1 EF SET Quick Check, 15 min, rough English level
+- [ ] L2 Goethe-Institut online placement test, German level (about 25 min)
+- [ ] L3 English baseline recording: 3 x 2 min (research to non-engineer, one result, a hard limitation question) (15 min)
+- [ ] L4 German baseline recording: 3 x 1 min (introduce yourself, typical day, a problem you solved) (15 min)
+- [ ] L5 Full EF SET test with free certificate (weekend, about 50-90 min)
+- [ ] L6 Trigger list: situations that make you nervous in each language (10 min)
+- [ ] L7 Find a tandem partner (university language centre) (10 min to sign up)
+
+After Week 0, weekday drills: Mon English 60-s research pitch, Tue German AI role-play, Wed live English,
+Thu tandem, Fri mission debrief, Sat course module. One mission a week from the mission bank.
+
+## Track J: journal (10 min, reply in the thread)
+English on Mon, Wed, Fri, Sun. German on Tue, Thu, Sat. One line counts. Never miss twice.
+
+## Streak
+- Days reported: 0
+- Last report: none
