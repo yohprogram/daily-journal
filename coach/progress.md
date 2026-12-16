@@ -10,7 +10,7 @@ Started: 2026-12-16. Daily budget: about 60 min (design/SHM about 25-30, languag
 Status legend: [x] done, [~] partial, [ ] next
 
 Setup week (Module 0, load sheet "Lastannahmen", split into short steps)
-- [ ] D0a Snow: Dlubal Geo-Zone Tool for your address, then roof snow load s = mu1 Ce Ct sk, 35 deg duo-pitch house (25 min)
+- [x] D0a Snow: Dlubal Geo-Zone Tool for your address, then roof snow load s = mu1 Ce Ct sk, 35 deg duo-pitch house (25 min)
 - [ ] D0b Wind: wind zone and qp from the simplified NA table, house about 9 m high, note terrain assumption (25 min)
 - [ ] D0c Write the one-page "Lastannahmen" in German with clause references, send a photo; Claude reviews as Prüfingenieur (25 min)
 - [ ] D0d Fix review findings, explain each number without notes (20 min)
@@ -37,5 +37,5 @@ Thu tandem, Fri mission debrief, Sat course module. One mission a week from the 
 English on Mon, Wed, Fri, Sun. German on Tue, Thu, Sat. One line counts. Never miss twice.
 
 ## Streak
-- Days reported: 0
-- Last report: none
+- Days reported: 1
+- Last report: 2026-12-16
