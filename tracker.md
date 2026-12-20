@@ -4,4 +4,4 @@ Starting weekly targets: design 150 min, SHM 120 min, English 90 min, German 90 
 
 | Week | Journal days | Design min | SHM min | English min | German min | Outputs | Energy avg | Experiment and result |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-W51 | | | | | | | | |
+| 2026-W51 | 0 | 25 | 0 | 0 | 0 | Snow load sheet step (sk, s for Weimar) | - | Coach started 16 Dec; only 1 of 4 days reported |
