@@ -31,7 +31,11 @@ Week 0 baselines
 - [ ] L6 Trigger list: situations that make you nervous in each language (10 min)
 - [ ] L7 Find a tandem partner (university language centre) (10 min to sign up)
 
-After Week 0, weekday drills: Mon English 60-s research pitch, Tue German AI role-play, Wed live English,
+English mode (from 2026-12-23, John's request): articulation training as conversation in the language thread.
+Mon/Wed/Fri: a conversational question, John answers, Claude replies with content reaction, a clearer rewrite of 1-2 sentences and a follow-up question. No English tests or drills for now (L1, L3, L5 paused).
+Tue/Thu/Sat: German tasks.
+
+Original pattern (German days still use it): weekday drills: Mon English 60-s research pitch, Tue German AI role-play, Wed live English,
 Thu tandem, Fri mission debrief, Sat course module. One mission a week from the mission bank.
 
 ## Track J: journal (10 min, reply in the thread)
