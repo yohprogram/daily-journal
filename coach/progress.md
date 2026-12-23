@@ -7,6 +7,7 @@ Started: 2026-12-16. Daily budget: about 60 min (design/SHM about 25-30, languag
 - German: unknown (Goethe placement pending)
 
 ## Track D: design office + SHM
+Check-ins run from the design thread, Mon to Sat 06:50 Berlin, about 15 min a day (from 2026-12-24).
 Status legend: [x] done, [~] partial, [ ] next
 
 Setup week (Module 0, load sheet "Lastannahmen", split into short steps)
