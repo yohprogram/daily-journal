@@ -1,5 +1,9 @@
 # Coach playbook
 
+**Since 2026-12-24:** daily check-ins (Mon-Sat, about 06:50) come from three separate track threads
+(design/SHM, language, journal), each writing its results to `coach/log/`. The combined thread only runs
+the Sunday weekly review across all three and fills `tracker.md`. The daily steps below are kept for reference.
+
 Claude runs this every morning. John never needs to open GitHub: he gets one short message in the project
 thread, does the work, and replies "done / not done + notes". Claude records everything here.
 
