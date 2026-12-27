@@ -42,5 +42,5 @@ Thu tandem, Fri mission debrief, Sat course module. One mission a week from the 
 English on Mon, Wed, Fri, Sun. German on Tue, Thu, Sat. One line counts. Never miss twice.
 
 ## Streak
-- Days reported: 1
-- Last report: 2026-12-16
+- Days reported: 2
+- Last report: 2026-12-27 (English voice session)
