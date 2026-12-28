@@ -32,7 +32,7 @@ Week 0 baselines
 - [ ] L7 Find a tandem partner (university language centre) (10 min to sign up)
 
 30-day articulation plan (from 2026-12-28, John's request): https://claude.ai/artifact/XTgf1M1A14jT1vPLdAkZL7
-About 10 min a day, 7 days a week (John, 28 Dec: option 1), counts sessions not days. Drill table: coach/articulation-30.md.
+3 min minimum, about 10 min normal, up to 15 min on good days; 7 days a week (John, 28 Dec: option 1), counts sessions not days. Drill table: coach/articulation-30.md.
 German: 2-min add-on on Tue/Thu/Sat only.
 Next session: Day 1 (baseline recording).
 Focus from the 27 Dec voice session: short uh (run/cup), th, ship/sheep, final b/p g/k, dropped "a", contractions, linking, stress.
