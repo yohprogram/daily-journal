@@ -31,6 +31,10 @@ Week 0 baselines
 - [ ] L6 Trigger list: situations that make you nervous in each language (10 min)
 - [ ] L7 Find a tandem partner (university language centre) (10 min to sign up)
 
+30-day articulation plan (from 2026-12-28, John's request): https://claude.ai/artifact/XTgf1M1A14jT1vPLdAkZL7
+About 10 min a day, counts sessions not days. Next session: Day 1 (baseline recording).
+Focus from the 27 Dec voice session: short uh (run/cup), th, ship/sheep, final b/p g/k, dropped "a", contractions, linking, stress.
+
 English mode (from 2026-12-23, John's request): articulation training as conversation in the language thread.
 Mon/Wed/Fri: a conversational question, John answers, Claude replies with content reaction, a clearer rewrite of 1-2 sentences and a follow-up question. No English tests or drills for now (L1, L3, L5 paused).
 Tue/Thu/Sat: German tasks.
