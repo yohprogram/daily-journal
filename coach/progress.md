@@ -34,7 +34,9 @@ Week 0 baselines
 30-day articulation plan (from 2026-12-28, John's request): https://claude.ai/artifact/XTgf1M1A14jT1vPLdAkZL7
 3 min minimum, about 10 min normal, up to 15 min on good days; 7 days a week (John, 28 Dec: option 1), counts sessions not days. Drill table: coach/articulation-30.md.
 German: 2-min add-on on Tue/Thu/Sat only.
-Next session: Day 1 (baseline recording).
+Next session: Day 2 (short uh). Day 1 done 2026-12-28 on a voice call (notes: coach/articulation/day01.md).
+Feedback format (John, 28 Dec): after he speaks, show the corrected text to read aloud, with / for brief pauses where fillers were, plus a short "What changed" list.
+Carry-over points: we've vs we have, th, fillers (whatever, yeah so), -ing forms.
 Focus from the 27 Dec voice session: short uh (run/cup), th, ship/sheep, final b/p g/k, dropped "a", contractions, linking, stress.
 
 English mode (from 2026-12-23, John's request): articulation training as conversation in the language thread.
